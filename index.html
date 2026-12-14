@@ -1,0 +1,40 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0, maximum-scale=1.0, user-scalable=no" />
+    <title>Autonomous Driving — Track Preview</title>
+  </head>
+  <body>
+    <div id="app"></div>
+    <div class="hud">
+      <h1>Autonomous Driving</h1>
+      <p id="speed" class="speed">0 km/h</p>
+      <p>WASD drive · Space brake · C camera · T autopilot · P park · L sensors</p>
+      <p id="stats" class="stats"></p>
+    </div>
+    <div class="top-actions">
+      <button type="button" id="autoToggle" class="auto-toggle">AUTO: OFF</button>
+      <button type="button" id="parkToggle" class="auto-toggle park-toggle">PARK</button>
+    </div>
+    <div class="touch-controls" aria-label="Driving controls">
+      <div
+        class="steer-slider"
+        id="steerSlider"
+        role="slider"
+        aria-label="Steering"
+        aria-valuemin="-1"
+        aria-valuemax="1"
+        aria-valuenow="0"
+      >
+        <div class="steer-rail"></div>
+        <div class="steer-thumb" id="steerThumb"><span></span><span></span><span></span></div>
+      </div>
+      <div class="tc-group">
+        <button type="button" data-drive="brake" aria-label="Brake and reverse">BRAKE</button>
+        <button type="button" data-drive="gas" aria-label="Accelerate">GAS</button>
+      </div>
+    </div>
+    <script type="module" src="/src/main.ts"></script>
+  </body>
+</html>
